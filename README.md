@@ -1,88 +1,87 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://raw.githubusercontent.com/TommasoScalici/TommasoScalici/master/ts_logo.png" alt="Logo" width="100" />
 
-<img 
-  src="https://raw.githubusercontent.com/TommasoScalici/TommasoScalici/master/ts_logo.png" 
-  alt="Tommaso Scalici Logo" 
-  align="right"
-  width="140" 
-/>
+  # Hi there, I'm Tommaso Scalici 👋
 
-I'm Tommaso Scalici, a **Software Developer | Artist | Playlist Curator** based in Palermo, Italy.
+  <h3>Senior Software Engineer | Azure AI Engineer</h3>
+  
+  <p>
+    I bridge the gap between <b>Enterprise Software Engineering</b> and <b>Generative AI</b>.<br>
+    Specializing in scalable, event-driven architectures and LLM integration in the Microsoft ecosystem.
+  </p>
 
-* 🚀 &nbsp; **Current Focus:** Building exceptional cross-platform mobile experiences with **Flutter** and exploring **AI-driven** solutions using the Google Cloud ecosystem (Vertex AI, Firebase).
-* 🏗️ &nbsp; **Background:** Solid full-stack foundation in the **.NET/Azure** enterprise world (C#, WPF, SPFx), now evolving towards modern frontend and serverless architectures.
-* 🎯 &nbsp; **Goal:** Combining clean code and architectural patterns to create intelligent, user-centric applications.
+  <br>
 
-<br clear="all" />
+  <a href="https://www.linkedin.com/in/tommasoscalici/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://tommasoscalici.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Website">
+  </a>
 
-### 🌎 Find me here
+  <br><br>
 
-<a href="https://www.linkedin.com/in/tommasoscalici/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://tommasoscalici.altervista.org" target="_blank"><img src="https://img.shields.io/badge/Website-333333?style=for-the-badge&logo=Blogger&logoColor=white" alt="Sito Web"></a>
+  <table>
+    <tr>
+      <td align="center" width="900px">
+        🚀 <b>Current Focus:</b> Building <b>AI Orchestration Agents</b> & Cloud Architectures (Azure/GCP).<br>
+        🏗️ <b>Background:</b> Solid .NET/Azure foundation, now focused on Modern Web (React 19).
+      </td>
+    </tr>
+  </table>
 
-<br>
-<br>
-
-### 🏆 Certifications
-
-* **Microsoft Certified:** Azure AI Fundamentals
-* **Microsoft Certified:** Azure Fundamentals
-* **Microsoft Certified:** Azure AI Engineer Associate
-* **Microsoft Certified:** Azure Developer Associate
-* **Google Cloud Skills Boost:** Prompt Design in Vertex AI
-
-<br>
-
-### 🔧 My Tech Stack
-
-#### ☁️ Cloud & AI (Focus)
-* **Google Cloud Platform:** Vertex AI, Firebase
-* **Microsoft Azure:** Azure AI, Azure Functions, SharePoint (SPFx)
-* **Concepts:** Prompt Engineering (RAG, CoT, ToT), Machine Learning Integration, Serverless Architecture
-
-#### 💻 Core Languages
-* **Dart** (Current Love)
-* C#
-* TypeScript / JavaScript
-* SQL
-
-#### 🚀 Frameworks & Ecosystems
-* **Flutter** (Mobile & Cross-platform)
-* **React**
-* .NET / ASP.NET Core
-* Blazor
-
-#### 🛠️ Tools & Data
-* **IDE:** VS Code, Visual Studio, Firebase Studio
-* **DB:** SQL Server, MongoDB, Firestore
-* **OS:** Linux & Windows
-* **DevOps:** Git, Bash, PowerShell
+</div>
 
 <br>
 
-### 📊 GitHub Stats
+### 🛠️ Tech Stack & Tools
 
-<a href="https://github.com/TommasoScalici">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TommasoScalici&theme=dark&layout=compact">
-</a>
-<a href="https://github.com/TommasoScalici">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/?username=TommasoScalici&theme=dark&show_icons=true">
-</a>
+<div align="center">
 
-<br><br>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  
+  <br>
 
-<a href="https://github.com/TommasoS/MathExtensions">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=TommasoScalici&repo=MathExtensions&theme=dark">
-</a>
-<a href="https://github.com/TommasoScalici/MVVMExtensions">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=TommasoScalici&repo=MVVMExtensions&theme=dark">
-</a>
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
+  <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" />
+
+  <br>
+
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+
+</div>
 
 <br>
+
+### 🏆 Top Certifications
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Microsoft-Azure_AI_Engineer_Associate-0078D4?style=flat&logo=microsoft" />
+  <img src="https://img.shields.io/badge/Microsoft-Azure_Developer_Associate-0078D4?style=flat&logo=microsoft" />
+  <img src="https://img.shields.io/badge/Google-Prompt_Design_in_Vertex_AI-4285F4?style=flat&logo=googlecloud&logoColor=white" />
+</div>
+
 <br>
 
-### 📈 Wakatime Stats
+### 📊 Coding Activity
 
-<figure>
-  <img align="center" src="https://wakatime.com/share/@5eee5d0c-eeca-4a29-bdc6-46a11e610fb6/82dcedaf-97e5-4fcb-9ee4-03942fd11225.svg"></img>
-</figure>
+<div align="center">
+  <a href="https://github.com/readme-stats/github-readme-stats">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=TommasoScalici&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
+  </a>
+  
+  <br><br>
+
+  <a href="https://wakatime.com/@5eee5d0c-eeca-4a29-bdc6-46a11e610fb6">
+    <img src="https://wakatime.com/share/@5eee5d0c-eeca-4a29-bdc6-46a11e610fb6/82dcedaf-97e5-4fcb-9ee4-03942fd11225.svg" alt="Wakatime Stats" />
+  </a>
+</div>
