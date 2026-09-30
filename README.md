@@ -41,30 +41,34 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3 align="center"><a href="https://github.com/TommasoScalici/tax_code_flutter">📱 Tax Code Flutter</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
-        <img src="https://img.shields.io/badge/Android%20%2F%20WearOS-34A853?style=flat-square&logo=android&logoColor=white" />
+    <td valign="top">
+      <h3><a href="https://github.com/TommasoScalici/tax_code_flutter">📱 Tax Code Flutter</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+        <img src="https://img.shields.io/badge/Android%20%2F%20WearOS-34A853?style=flat-square&logo=android&logoColor=white" alt="Android / WearOS" />
       </p>
       <p>Modern cross-device Android and Wear OS application to calculate, validate, and organize Italian tax codes (Codice Fiscale) with seamless sync.</p>
     </td>
-    <td width="33%" valign="top">
-      <h3 align="center"><a href="https://github.com/TommasoScalici/smart-spotify-playlist-curator">🎧 Smart Spotify Curator</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spotify%20API-1DB954?style=flat-square&logo=spotify&logoColor=white" />
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/TommasoScalici/smart-spotify-playlist-curator">🎧 Smart Spotify Curator</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Spotify%20API-1DB954?style=flat-square&logo=spotify&logoColor=white" alt="Spotify API" />
       </p>
       <p>Serverless automation engine leveraging Firebase Cloud Functions and Spotify Web API to dynamically manage and curate smart music playlists.</p>
     </td>
-    <td width="33%" valign="top">
-      <h3 align="center"><a href="https://github.com/TommasoScalici/tommasoscalici.dev">🌐 tommasoscalici.dev</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Astro%207-BC52EE?style=flat-square&logo=astro&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind%20v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-        <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3><a href="https://github.com/TommasoScalici/tommasoscalici.dev">🌐 tommasoscalici.dev</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Astro%207-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro 7" />
+        <img src="https://img.shields.io/badge/Tailwind%20v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind v4" />
+        <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
       </p>
       <p>Personal portfolio & music showcase built with Astro 7 and Tailwind v4. Features a zero-JS by default architecture and high-performance Cyber-Noir design.</p>
     </td>
@@ -143,6 +147,7 @@
 [![Listen on Spotify](https://img.shields.io/badge/Spotify-Artist_Profile-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/artist/6KswMpmmtp3tUbWF3TjBgD)
 [![Coding Lofi](https://img.shields.io/badge/Playlist-Coding_Lofi_☕-FF7043?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/playlist/0yF9pJ62XkAgxDGMlbyenf)
 [![Modern Prog](https://img.shields.io/badge/Playlist-Modern_Prog_⚡-7C4DFF?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/playlist/32xYNI24QWMWfSgG1xZgjI)
+[![Anime & JRPG](https://img.shields.io/badge/Playlist-Anime_%26_JRPG_⚔️-E11D48?style=for-the-badge&logo=spotify&logoColor=white)](https://tommasoscalici.dev/jrpg/)
 
 </div>
 
