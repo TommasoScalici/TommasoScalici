@@ -10,6 +10,8 @@
   <p align="center">
     <a href="https://tommasoscalici.dev"><strong>tommasoscalici.dev</strong></a>
     &nbsp;·&nbsp;
+    <a href="https://tommasoscalici.dev/cv/"><strong>CV</strong></a>
+    &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/tommasoscalici">LinkedIn</a>
     &nbsp;·&nbsp;
     <a href="https://open.spotify.com/artist/6KswMpmmtp3tUbWF3TjBgD">Spotify</a>
@@ -22,29 +24,33 @@
 
 ---
 
-Senior Software Engineer & Architect based in Palermo, Italy — building distributed `.NET` & cloud systems (`GCP` / `Azure`), privacy-first `Flutter` apps, and production `Cloud AI` integrations.
+Senior Full-Stack & Cloud AI Engineer based in Palermo, Italy (Open to Full-Remote EU) — building distributed `.NET` & cloud systems (`Azure` / `GCP`), `TypeScript` / `React` platforms, privacy-first `Flutter` apps, and production `Cloud AI` integrations.
 
 Grounded in three principles: **architecture before implementation**, **privacy & local-first by default**, and **intentional subtraction**. When the IDE closes, I produce progressive metal.
 
 ---
 
-### 01. Featured Projects
+### 01. Featured Projects & Case Studies
 
-**[Tax Code by Tommaso Scalici](https://github.com/TommasoScalici/tax_code_flutter)** · `LIVE` — [Google Play ↗](https://play.google.com/store/apps/details?id=tommasoscalici.taxcode) · [Overview ↗](https://tommasoscalici.dev/apps/taxcode/)  
-Android & Wear OS application for calculating, verifying, and managing Italian tax codes. Offline-first architecture with Gemini AI document scanning and optional cross-device cloud sync.  
-`Flutter` · `Dart` · `Android & Wear OS` · `Gemini AI` · `Firebase`
+**AI Document Intelligence Platform (NDA — Global Energy Enterprise)** · `ENTERPRISE` — [Case Study ↗](https://tommasoscalici.dev/projects/ai-document-intelligence/)  
+Azure microservices platform (`.NET Core` + `React` / `TypeScript`) combining pre-built AI services and domain-adapted NLP models for automated document summarization, cross-document comparison, semantic extraction, and Human-in-the-Loop review.  
+`.NET Core` · `React` · `TypeScript` · `Azure AI` · `NLP` · `Microservices`
 
-**[AlNetto](https://github.com/TommasoScalici/alnetto)** · `COMING SOON` — [Overview ↗](https://tommasoscalici.dev/apps/alnetto/)  
-Privacy-first, local-first Android app for Safe to Spend (*"Al Netto per te"*) budgeting, Accrual vs Cashflow views, 12-month projections, and JSON/CSV/XLSX export.  
-`Flutter` · `Dart` · `Riverpod` · `Drift SQLite` · `Material 3`
+**[Tax Code by Tommaso Scalici](https://github.com/TommasoScalici/tax_code_flutter)** · `LIVE` — [Google Play ↗](https://play.google.com/store/apps/details?id=tommasoscalici.taxcode) · [Overview ↗](https://tommasoscalici.dev/apps/taxcode/) · [Case Study ↗](https://tommasoscalici.dev/projects/tax-code/)  
+Offline-first Android & Pure Flutter Wear OS application (`5,600+` organic installs, `~1,000` active devices, `~350` MAU) featuring multimodal Google Vertex AI Gemini Flash document scanning via Firebase Cloud Functions.  
+`Flutter` · `Dart` · `Wear OS` · `Vertex AI` · `Gemini Flash` · `Firebase`
 
-**[tommasoscalici.dev](https://github.com/TommasoScalici/tommasoscalici.dev)** · `LIVE` — [Visit ↗](https://tommasoscalici.dev)  
-Personal portfolio & music hub built on an Obsidian Studio design system with zero-JS by default, Hub & Spoke Bento layout, and machine-readable AI endpoints.  
+**[AlNetto](https://github.com/TommasoScalici/alnetto)** · `PRIVATE BETA` — [Overview ↗](https://tommasoscalici.dev/apps/alnetto/) · [Case Study ↗](https://tommasoscalici.dev/projects/alnetto/)  
+Privacy-first, local-first Android personal finance engine structured as a Dart Pub Workspace monorepo with a custom static analyzer plugin (`alnetto_lints`), integer minor-unit math, Drift SQLite persistence, and optional EU GDPR Firebase sync.  
+`Flutter` · `Dart` · `Dart Pub Workspace` · `Riverpod` · `Drift SQLite` · `Firebase`
+
+**[Smart Spotify Curator](https://github.com/TommasoScalici/smart-spotify-playlist-curator)** · `OPEN SOURCE` — [Case Study ↗](https://tommasoscalici.dev/projects/smart-spotify-curator/)  
+Deterministic AI playlist orchestration app built with React 19, Firebase Cloud Functions (Gen 2), and `@google/genai` (Gemini Flash structured outputs), diff-based mutations with Dry-Run preview, and server-side OAuth 2.0 CSRF boundaries.  
+`React 19` · `TypeScript` · `Gemini API` · `Firebase Functions Gen 2` · `OAuth 2.0`
+
+**[tommasoscalici.dev](https://github.com/TommasoScalici/tommasoscalici.dev)** · `LIVE` — [Visit ↗](https://tommasoscalici.dev) · [CV ↗](https://tommasoscalici.dev/cv/)  
+Personal portfolio, Career OS, and music hub built on an Obsidian Studio design system with a shared Brand SSOT, zero-JS by default, print-ready CV, and machine-readable AI endpoints.  
 `Astro 7` · `Tailwind v4` · `TypeScript` · `Cloudflare Pages`
-
-**[Smart Spotify Curator](https://github.com/TommasoScalici/smart-spotify-playlist-curator)** · `OPEN SOURCE`  
-Serverless automation tool for dynamically curating and managing Spotify playlists through Firebase Cloud Functions and the Spotify Web API.  
-`React` · `TypeScript` · `Tailwind CSS` · `Firebase Functions` · `Spotify Web API`
 
 ---
 
@@ -52,9 +58,9 @@ Serverless automation tool for dynamically curating and managing Spotify playlis
 
 | Domain | Focus | Stack |
 | :--- | :--- | :--- |
-| **Enterprise & Cloud Architecture** | Distributed systems, project analysis, long-term maintainability | `.NET` · `C#` · `GCP` · `Azure` |
+| **Enterprise & Cloud Architecture** | Distributed systems, project analysis, long-term maintainability | `.NET` · `C#` · `Azure` · `GCP` |
 | **Cross-Platform & Web Products** | Offline-first Android/Wear OS apps and fast web products | `Flutter` · `Dart` · `TypeScript` · `React` · `Angular` · `Astro` · `Tailwind` |
-| **Applied Cloud AI** | Production LLM & Gemini API integrations, multimodal OCR, serverless | `Vertex AI` · `Gemini API` · `Firebase` · `Cloud Run` |
+| **Applied Cloud AI** | Production LLM & Gemini API integrations, multimodal OCR, serverless | `Azure AI` · `Vertex AI` · `Gemini API` · `Firebase` · `Cloud Run` |
 
 ---
 
@@ -84,13 +90,15 @@ Serverless automation tool for dynamically curating and managing Spotify playlis
 curl -s https://tommasoscalici.dev/llms.txt
 ```
 
-[llms.txt](https://tommasoscalici.dev/llms.txt) · [MCP Config](https://tommasoscalici.dev/.well-known/mcp/config.json) · [OpenAPI](https://tommasoscalici.dev/.well-known/openapi.yaml) · [API Catalog](https://tommasoscalici.dev/.well-known/api-catalog.json) · [JSON API (`bio` · `projects` · `music`)](https://tommasoscalici.dev/api/projects.json)
+[llms.txt](https://tommasoscalici.dev/llms.txt) · [Resume JSON](https://tommasoscalici.dev/api/resume.json) · [MCP Config](https://tommasoscalici.dev/.well-known/mcp/config.json) · [OpenAPI](https://tommasoscalici.dev/.well-known/openapi.yaml) · [API Catalog](https://tommasoscalici.dev/.well-known/api-catalog.json) · [JSON API (`resume` · `bio` · `projects` · `music`)](https://tommasoscalici.dev/api/projects.json)
 
 ---
 
 <div align="center">
   <sub>
     Obsidian Studio
+    &nbsp;·&nbsp;
+    <a href="https://tommasoscalici.dev/cv/">CV</a>
     &nbsp;·&nbsp;
     <a href="https://tommasoscalici.dev/uses/">Uses &amp; Gear</a>
     &nbsp;·&nbsp;
