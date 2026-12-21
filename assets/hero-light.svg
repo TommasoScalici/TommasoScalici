@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="244" viewBox="0 0 900 244" role="img" aria-labelledby="hero-light-title hero-light-desc">
   <title id="hero-light-title">Tommaso Scalici — Architecting Code. Composing Soundscapes.</title>
-  <desc id="hero-light-desc">Senior Software Engineer &amp; Architect · Cloud AI &amp; Flutter · Prog Metal Producer</desc>
+  <desc id="hero-light-desc">Senior Full-Stack &amp; Cloud AI Engineer · Cloud AI &amp; Flutter · Prog Metal Producer</desc>
 
   <defs>
     <clipPath id="card-clip">
@@ -98,7 +98,7 @@
     font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
     font-size="13"
     font-weight="500"
-  >Senior Software Engineer &amp; Architect&#160;·&#160;Cloud AI &amp; Flutter&#160;·&#160;Prog Metal Producer</text>
+  >Senior Full-Stack &amp; Cloud AI Engineer&#160;·&#160;Cloud AI &amp; Flutter&#160;·&#160;Prog Metal Producer</text>
 
   <!-- Right Polyrhythmic Architectural Signature (7/8-inspired studio meter) -->
   <text
@@ -141,7 +141,7 @@
     font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
     font-size="11.5"
     font-weight="500"
-  >.NET / C# · GCP &amp; Azure · Flutter · TypeScript / Astro · Gemini AI</text>
+  >.NET / C# · TypeScript / React · Flutter · Azure AI &amp; GCP Gemini</text>
 
   <text
     x="860"
