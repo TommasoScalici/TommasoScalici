@@ -40,7 +40,7 @@ Azure microservices platform (`.NET Core` + `React` / `TypeScript`) combining pr
 Offline-first Android & Pure Flutter Wear OS application (`5,600+` organic installs, `~1,000` active devices, `~350` MAU) featuring multimodal Google Vertex AI Gemini Flash document scanning via Firebase Cloud Functions.  
 `Flutter` · `Dart` · `Wear OS` · `Vertex AI` · `Gemini Flash` · `Firebase`
 
-**[AlNetto](https://github.com/TommasoScalici/alnetto)** · `PRIVATE BETA` — [Overview ↗](https://tommasoscalici.dev/apps/alnetto/) · [Case Study ↗](https://tommasoscalici.dev/projects/alnetto/)  
+**[AlNetto](https://github.com/TommasoScalici/alnetto)** · `LIVE` — [Google Play ↗](https://play.google.com/store/apps/details?id=dev.tommasoscalici.alnetto) · [Overview ↗](https://tommasoscalici.dev/apps/alnetto/) · [Case Study ↗](https://tommasoscalici.dev/projects/alnetto/)  
 Privacy-first, local-first Android personal finance engine structured as a Dart Pub Workspace monorepo with a custom static analyzer plugin (`alnetto_lints`), integer minor-unit math, Drift SQLite persistence, and optional EU GDPR Firebase sync.  
 `Flutter` · `Dart` · `Dart Pub Workspace` · `Riverpod` · `Drift SQLite` · `Firebase`
 
